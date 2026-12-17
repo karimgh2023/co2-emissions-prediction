@@ -1,0 +1,78 @@
+{
+  "n_train": 10760,
+  "n_test": 613,
+  "test_year": 2026,
+  "feature_sets": {
+    "specs": {
+      "models": {
+        "Ridge (linear)": {
+          "cv_MAE": 18.17,
+          "cv_MAE_std": 0.35,
+          "cv_R2": 0.8403,
+          "test": {
+            "MAE": 23.44,
+            "RMSE": 30.9,
+            "R2": 0.7829
+          }
+        },
+        "Random Forest": {
+          "cv_MAE": 10.13,
+          "cv_MAE_std": 0.3,
+          "cv_R2": 0.9374,
+          "test": {
+            "MAE": 10.99,
+            "RMSE": 16.91,
+            "R2": 0.935
+          }
+        },
+        "Gradient Boosting": {
+          "cv_MAE": 10.88,
+          "cv_MAE_std": 0.31,
+          "cv_R2": 0.9355,
+          "test": {
+            "MAE": 13.34,
+            "RMSE": 18.74,
+            "R2": 0.9201
+          }
+        }
+      },
+      "best": "Random Forest"
+    },
+    "full": {
+      "models": {
+        "Ridge (linear)": {
+          "cv_MAE": 1.99,
+          "cv_MAE_std": 0.07,
+          "cv_R2": 0.9962,
+          "test": {
+            "MAE": 1.85,
+            "RMSE": 4.12,
+            "R2": 0.9961
+          }
+        },
+        "Random Forest": {
+          "cv_MAE": 0.96,
+          "cv_MAE_std": 0.07,
+          "cv_R2": 0.9981,
+          "test": {
+            "MAE": 0.91,
+            "RMSE": 3.16,
+            "R2": 0.9977
+          }
+        },
+        "Gradient Boosting": {
+          "cv_MAE": 1.1,
+          "cv_MAE_std": 0.05,
+          "cv_R2": 0.9985,
+          "test": {
+            "MAE": 1.33,
+            "RMSE": 3.65,
+            "R2": 0.997
+          }
+        }
+      },
+      "best": "Random Forest"
+    }
+  },
+  "baseline_test_MAE_predict_mean": 54.35
+}
